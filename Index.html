@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GaMonix Business | Anuncie Conosco</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #0a0a0a; color: #ffffff; font-family: sans-serif; line-height: 1.6; }
+        .header { background: #000; padding: 60px 20px; border-bottom: 2px solid #ffd700; text-align: center; }
+        .logo { color: #ffd700; font-size: 2.5rem; font-weight: 900; text-transform: uppercase; }
+        .subtitle { color: #888; margin-top: 10px; }
+        .container { max-width: 600px; margin: 40px auto; padding: 0 20px; }
+        .card { background: #111; border: 1px solid #333; border-radius: 15px; padding: 30px; margin-bottom: 25px; text-align: center; }
+        .price { font-size: 2.5rem; font-weight: bold; color: #fff; margin: 15px 0; }
+        .price span { font-size: 1rem; color: #ffd700; }
+        .btn { background: #ffd700; color: #000; padding: 18px; text-decoration: none; font-weight: bold; border-radius: 10px; display: block; width: 100%; border: none; cursor: pointer; font-size: 1.1rem; }
+        .footer { text-align: center; padding: 40px; color: #444; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">GAMONIX</div>
+        <p class="subtitle">Portal Oficial de Classificados e Banners</p>
+    </div>
+    <div class="container">
+        <div class="card">
+            <h3>BANNER MENSAL</h3>
+            <p>Sua marca em destaque no nosso ecossistema.</p>
+            <div class="price">R$ 20,00 <span>/mês</span></div>
+            <button onclick="enviar()" class="btn">ALUGAR AGORA</button>
+        </div>
+    </div>
+    <div class="footer">© 2026 GaMonix Business - Oficial</div>
+    <script>
+        function enviar() {
+            const tel = '639708927961';
+            const texto = encodeURIComponent('Olá Willians! Quero anunciar no Portal GaMonix por R$ 20,00 mensal.');
+            window.location.href = 'https://wa.me/' + tel + '?text=' + texto;
+        }
+    </script>
+</body>
+</html>
